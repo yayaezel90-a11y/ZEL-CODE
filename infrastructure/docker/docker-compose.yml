@@ -1,0 +1,17 @@
+services:
+  web:
+    image: python:3.12-alpine
+    working_dir: /app
+    command: python -m http.server 4173
+    ports:
+      - "4173:4173"
+    volumes:
+      - ../../:/app:ro
+  redis:
+    image: redis:7-alpine
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: zel_code
+      POSTGRES_USER: zel
+      POSTGRES_PASSWORD: zel_dev_password

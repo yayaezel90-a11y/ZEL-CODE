@@ -1,0 +1,15 @@
+export const webAppModules = [
+  'Command Center',
+  'Workspace Home',
+  'Projects',
+  'Tasks',
+  'Chat',
+  'Agents',
+  'Memory',
+  'Knowledge',
+  'Documents',
+  'Files',
+  'Analytics',
+  'Billing',
+  'Settings',
+];

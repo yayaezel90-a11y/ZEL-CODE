@@ -1,0 +1,15 @@
+export const marketingSections = [
+  'Hero',
+  'Trust',
+  'Features',
+  'Workspace',
+  'Agents',
+  'Memory',
+  'Knowledge',
+  'Analytics',
+  'Testimonials',
+  'Pricing',
+  'FAQ',
+  'CTA',
+  'Footer',
+];
