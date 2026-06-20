@@ -1,0 +1,12 @@
+{
+  "organization": { "name": "ZEL Technologies", "slug": "zel-technologies" },
+  "workspace": { "name": "Startup Command", "plan": "PROMAX", "status": "active" },
+  "project": { "title": "AI SaaS Launch", "status": "Active", "progress": 72 },
+  "agents": [
+    { "name": "CEO Agent", "role": "Business Strategy", "status": "Thinking" },
+    { "name": "CTO Agent", "role": "Architecture", "status": "Researching" },
+    { "name": "Developer Agent", "role": "Coding", "status": "Working" },
+    { "name": "Marketing Agent", "role": "Growth", "status": "Idle" }
+  ],
+  "metrics": { "projects": 24, "tasks": 184, "memoryItems": 8200, "aiRequests": 18240 }
+}

@@ -1,0 +1,23 @@
+metrics:
+  system:
+    - cpu
+    - memory
+    - network
+    - database_load
+    - queue_depth
+  application:
+    - latency
+    - requests_per_minute
+    - errors
+    - page_load
+  ai:
+    - token_usage
+    - model_latency
+    - model_errors
+    - ai_cost
+  business:
+    - users
+    - revenue
+    - retention
+    - churn
+    - conversion

@@ -1,0 +1,13 @@
+{
+  "name": "zel-code",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Premium AI operating system prototype for ZEL CODE.",
+  "scripts": {
+    "start": "node server.js",
+    "build": "rm -rf dist && mkdir -p dist/src dist/pages && cp index.html dist/index.html && cp src/app.js src/styles.css dist/src/ && cp pages/*.html dist/pages/",
+    "preview": "python3 -m http.server 4173 -d dist",
+    "api": "node server.js",
+    "check": "scripts/check-static-site.sh && python3 scripts/validate-structure.py"
+  }
+}

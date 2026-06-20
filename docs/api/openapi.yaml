@@ -1,0 +1,44 @@
+openapi: 3.1.0
+info:
+  title: ZEL CODE API
+  version: 0.1.0
+  description: API blueprint for the ZEL CODE AI Operating System.
+paths:
+  /api/auth/register:
+    post:
+      summary: Register a user
+      responses:
+        '201': { description: User created }
+  /api/auth/login:
+    post:
+      summary: Login a user
+      responses:
+        '200': { description: Session created }
+  /api/workspaces:
+    get:
+      summary: List workspaces
+      responses:
+        '200': { description: Workspace list }
+    post:
+      summary: Create workspace
+      responses:
+        '201': { description: Workspace created }
+  /api/projects:
+    get:
+      summary: List projects
+      responses:
+        '200': { description: Project list }
+    post:
+      summary: Create project
+      responses:
+        '201': { description: Project created }
+  /api/agents/run:
+    post:
+      summary: Run an agent
+      responses:
+        '202': { description: Agent task queued }
+  /api/billing/checkout:
+    post:
+      summary: Start checkout
+      responses:
+        '200': { description: Checkout session created }

@@ -1,0 +1,20 @@
+:root {
+  --zel-midnight: #05070d;
+  --zel-graphite: #0b1019;
+  --zel-slate: #111827;
+  --zel-blue: #2475ff;
+  --zel-cyan: #68e1ff;
+  --zel-text: #f7fbff;
+  --zel-muted: #96a3b8;
+  --zel-radius-xs: 4px;
+  --zel-radius-sm: 8px;
+  --zel-radius-md: 12px;
+  --zel-radius-lg: 16px;
+  --zel-radius-xl: 20px;
+  --zel-radius-2xl: 24px;
+  --zel-radius-3xl: 32px;
+  --zel-motion-fast: 150ms;
+  --zel-motion-normal: 300ms;
+  --zel-motion-complex: 500ms;
+  --zel-motion-cinematic: 1200ms;
+}

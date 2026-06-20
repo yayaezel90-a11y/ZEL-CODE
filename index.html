@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ZEL CODE is a premium AI Operating System for workspaces, projects, agents, memory, knowledge, and enterprise teams." />
+    <meta name="theme-color" content="#05070d" />
+    <meta property="og:title" content="ZEL CODE — AI Operating System" />
+    <meta property="og:description" content="Build Faster. Think Smarter. Operate with Intelligence." />
+    <meta property="og:type" content="website" />
+    <title>ZEL CODE — AI Operating System</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <section class="boot" aria-label="ZEL CODE boot sequence">
+        <canvas class="network-canvas" id="bootCanvas"></canvas>
+        <div class="boot-logo" aria-hidden="true">
+          <svg viewBox="0 0 96 96"><path d="M18 20h60L28 76h50" /><circle cx="18" cy="20" r="6" /><circle cx="78" cy="20" r="6" /><circle cx="28" cy="76" r="6" /><circle cx="78" cy="76" r="6" /><circle cx="48" cy="48" r="7" /></svg>
+        </div>
+        <div class="boot-panel glass">
+          <p class="eyebrow">ZEL TECHNOLOGIES</p>
+          <h1>Initializing Intelligence</h1>
+          <ul id="bootSteps" aria-live="polite"></ul>
+        </div>
+      </section>
+
+      <header class="topbar glass">
+        <a class="brand" href="#hero" aria-label="ZEL CODE home">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 14h40L20 50h32" /><circle cx="12" cy="14" r="4" /><circle cx="52" cy="14" r="4" /><circle cx="20" cy="50" r="4" /><circle cx="52" cy="50" r="4" /><circle cx="32" cy="32" r="5" /></svg>
+          <span>ZEL CODE</span>
+        </a>
+        <nav class="navlinks" aria-label="Primary navigation">
+          <a href="#command">Command</a>
+          <a href="#workspace">Workspace</a>
+          <a href="#agents">Agents</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#pricing">Pricing</a>
+        </nav>
+        <button class="button button-ghost" data-open-command>Ctrl K</button>
+      </header>
+
+      <main class="shell">
+        <section class="hero section-full" id="hero">
+          <canvas class="network-canvas" id="heroCanvas"></canvas>
+          <div class="orb orb-blue"></div>
+          <div class="orb orb-cyan"></div>
+          <div class="hero-content reveal">
+            <div class="logo-chip glass"><span>Z</span> AI Operating System</div>
+            <h1>Build Faster.<br />Think Smarter.<br />Operate with Intelligence.</h1>
+            <p>AI Operating System for individuals, teams, startups, and enterprises — built around workspaces, agents, memory, knowledge, research, and automation.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#command">Start Free</a>
+              <a class="button button-secondary" href="#product-demo">Watch Demo</a>
+              <a class="button button-ghost" href="#pricing">Book Demo</a>
+            </div>
+          </div>
+          <aside class="system-card glass reveal delay-2" aria-label="System status">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <p class="eyebrow">SYSTEM READY</p>
+            <h2>Command Center online</h2>
+            <small>Memory • Knowledge • Agents • Projects • Billing • Analytics</small>
+          </aside>
+        </section>
+
+        <section class="trust section" aria-label="Platform metrics">
+          <div class="metric glass"><strong>128K</strong><span>AI Requests</span></div>
+          <div class="metric glass"><strong>42K</strong><span>Projects Created</span></div>
+          <div class="metric glass"><strong>9.8K</strong><span>Teams Activated</span></div>
+          <div class="metric glass"><strong>99.9%</strong><span>Target SLA</span></div>
+        </section>
+
+        <section class="command section" id="command">
+          <div class="section-heading centered">
+            <p class="eyebrow">COMMAND CENTER</p>
+            <h2>Not a chatbot. A system-level command surface.</h2>
+            <p>The primary interaction is a workspace command bar that can create projects, research markets, generate business plans, build agents, and organize knowledge.</p>
+          </div>
+          <div class="commandbar glass">
+            <span class="command-icon">⌘</span>
+            <input value="What would you like to build today?" readonly aria-label="Command prompt" />
+            <button>Execute</button>
+          </div>
+          <div class="prompt-grid" id="promptGrid"></div>
+        </section>
+
+        <section class="product-demo section" id="product-demo">
+          <div class="app-frame glass">
+            <aside class="sidebar">
+              <div class="workspace-pill"><b>Personal OS</b><small>PRO Workspace</small></div>
+              <a class="active">Command</a><a>Projects</a><a>Agents</a><a>Memory</a><a>Knowledge</a><a>Documents</a><a>Analytics</a><a>Billing</a><a>Settings</a>
+            </aside>
+            <div class="demo-main">
+              <div class="demo-header">
+                <div><p class="eyebrow">LIVE WORKSPACE</p><h2>AI SaaS Launch</h2></div>
+                <button class="button button-secondary">Invite Team</button>
+              </div>
+              <div class="widget-grid">
+                <article class="widget wide"><b>Project Progress</b><span>72%</span><progress value="72" max="100"></progress></article>
+                <article class="widget"><b>Tasks</b><span>84</span><small>18 in progress</small></article>
+                <article class="widget"><b>Agents</b><span>12</span><small>4 working now</small></article>
+                <article class="widget"><b>Memory</b><span>2.4K</span><small>semantic items</small></article>
+                <article class="widget"><b>AI Usage</b><span>18.2K</span><small>requests/month</small></article>
+              </div>
+              <div class="workspace-columns">
+                <article class="panel-card"><h3>Agent Thinking</h3><ul><li>Understanding request</li><li>Planning research</li><li>Generating execution roadmap</li></ul></article>
+                <article class="panel-card graph-card"><h3>Knowledge Graph</h3><div class="graph-nodes"><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+              </div>
+            </div>
+            <aside class="context-panel">
+              <p class="eyebrow">CONTEXT</p>
+              <h3>Active Agent</h3>
+              <div class="agent-mini"><span>CTO</span><div><b>Architecture Agent</b><small>Researching scale plan</small></div></div>
+              <h3>Related Knowledge</h3>
+              <p>Market research, launch roadmap, pricing analysis, auth architecture, billing system.</p>
+            </aside>
+          </div>
+        </section>
+
+        <section class="features section" id="features">
+          <div class="section-heading">
+            <p class="eyebrow">CORE SYSTEMS</p>
+            <h2>Everything feels connected because every module shares context.</h2>
+          </div>
+          <div class="feature-grid" id="featureGrid"></div>
+        </section>
+
+        <section class="workspace section" id="workspace">
+          <div class="section-heading">
+            <p class="eyebrow">WORKSPACE OS</p>
+            <h2>Workspace is the heart of ZEL CODE.</h2>
+            <p>Projects, files, tasks, documents, chats, agents, memory, knowledge, analytics, and team activity live inside one operating environment.</p>
+          </div>
+          <div class="timeline glass">
+            <div><strong>Organization</strong><span>Company or personal account</span></div>
+            <div><strong>Workspace</strong><span>Personal, startup, agency, school, research</span></div>
+            <div><strong>Project</strong><span>Milestones, tasks, files, documents</span></div>
+            <div><strong>Knowledge</strong><span>Structured intelligence graph</span></div>
+            <div><strong>Agents</strong><span>Virtual expert execution layer</span></div>
+          </div>
+        </section>
+
+        <section class="agents section" id="agents">
+          <div class="section-heading centered">
+            <p class="eyebrow">MULTI-AGENT PLATFORM</p>
+            <h2>Virtual expert teams for strategy, architecture, code, research, and growth.</h2>
+          </div>
+          <div class="agent-grid" id="agentGrid"></div>
+        </section>
+
+        <section class="auth-billing section" id="auth-billing">
+          <div class="auth-card glass">
+            <p class="eyebrow">AUTHENTICATION</p>
+            <h2>Enterprise-grade login experience.</h2>
+            <label>Email<input value="founder@zelcode.ai" readonly /></label>
+            <label>Password<input type="password" value="premium-platform" readonly /></label>
+            <div class="strength"><span></span><span></span><span></span><span></span><b>Very Strong</b></div>
+            <button class="button button-primary">Verifying Identity</button>
+          </div>
+          <div class="billing-card glass">
+            <p class="eyebrow">BILLING DASHBOARD</p>
+            <h2>Financial control center.</h2>
+            <div class="billing-row"><span>Current Plan</span><b>PROMAX</b></div>
+            <div class="billing-row"><span>AI Requests</span><b>18,240 / 50,000</b></div>
+            <div class="billing-row"><span>Payment Methods</span><b>QRIS • Cards • VA • Wallets</b></div>
+            <div class="billing-row"><span>Renewal</span><b>July 18, 2026</b></div>
+          </div>
+        </section>
+
+        <section class="architecture section" id="architecture">
+          <div class="section-heading centered">
+            <p class="eyebrow">ENTERPRISE ARCHITECTURE</p>
+            <h2>Designed to scale from MVP to global SaaS platform.</h2>
+          </div>
+          <div class="architecture-grid">
+            <article class="glass"><h3>Frontend Layer</h3><p>Marketing, web app, admin, docs, mobile PWA, command palette, realtime UI.</p></article>
+            <article class="glass"><h3>Application Layer</h3><p>Auth, users, workspaces, projects, tasks, chat, agents, billing, analytics.</p></article>
+            <article class="glass"><h3>AI Layer</h3><p>Model router, context engine, memory engine, research engine, workflow engine.</p></article>
+            <article class="glass"><h3>Data Layer</h3><p>PostgreSQL, Redis, object storage, search index, vector search, audit logs.</p></article>
+          </div>
+        </section>
+
+        <section class="pricing section" id="pricing">
+          <div class="section-heading centered">
+            <p class="eyebrow">PRICING</p>
+            <h2>Scale from individual users to enterprise organizations.</h2>
+          </div>
+          <div class="price-grid" id="priceGrid"></div>
+        </section>
+
+        <section class="faq section" id="faq">
+          <div class="section-heading centered"><p class="eyebrow">FAQ</p><h2>Built as a premium AI workspace ecosystem.</h2></div>
+          <details open><summary>Is ZEL CODE only a chatbot?</summary><p>No. Chat is one module inside a larger workspace, project, knowledge, memory, agent, and automation operating system.</p></details>
+          <details><summary>Can teams use it?</summary><p>Yes. The architecture includes organizations, workspaces, roles, permissions, audit logs, team invitations, and realtime collaboration.</p></details>
+          <details><summary>What makes it premium?</summary><p>The product direction emphasizes calm dark UI, glass depth, purposeful motion, command-first navigation, and enterprise-grade workflows.</p></details>
+        </section>
+      </main>
+
+      <footer class="footer section">
+        <div><b>ZEL CODE</b><span>AI Operating System by ZEL TECHNOLOGIES</span></div>
+        <nav><a>Products</a><a>Developers</a><a>Resources</a><a>Legal</a></nav>
+      </footer>
+
+      <dialog class="palette glass" id="palette">
+        <button class="palette-close" data-close-command aria-label="Close command palette">×</button>
+        <p class="eyebrow">GLOBAL COMMAND PALETTE</p>
+        <input placeholder="Search projects, agents, files, knowledge..." autofocus />
+        <div class="palette-actions"><button>Create Project</button><button>Start Chat</button><button>Upload File</button><button>Invite User</button><button>Switch Agent</button><button>Open Billing</button></div>
+      </dialog>
+    </div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "product": "ZEL CODE",
+  "company": "ZEL TECHNOLOGIES",
+  "modules": {
+    "apps": ["web", "admin", "docs", "marketing", "mobile"],
+    "packages": ["ui", "types", "config", "auth", "database", "ai", "events", "permissions", "notifications", "workflows", "search", "storage", "analytics", "billing"],
+    "services": ["auth", "user", "workspace", "project", "task", "chat", "agent", "memory", "knowledge", "billing", "analytics", "notification", "search", "storage"],
+    "infrastructure": ["docker", "kubernetes", "terraform", "monitoring"],
+    "docs": ["product", "architecture", "api", "security", "roadmap", "ux", "backend", "admin", "ai", "workspace", "billing", "marketplace", "community", "ecosystem", "growth", "operations", "testing", "localization"]
+  }
+}
